@@ -1,25 +1,25 @@
 class Sasso < Formula
   desc "A pure-Rust SCSS to CSS compiler (a dart-sass alternative). Zero dependencies, wasm-friendly, embeddable as a library and usable as a CLI."
   homepage "https://github.com/momiji-rs/sasso"
-  version "0.21.0"
+  version "0.22.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/momiji-rs/sasso/releases/download/v0.21.0/sasso-aarch64-apple-darwin.tar.xz"
-      sha256 "6e09712b862cd37ad1531d9a0c31377ab31f89d0f01ba0c273f9f3acf0fd2a2c"
+      url "https://github.com/momiji-rs/sasso/releases/download/v0.22.1/sasso-aarch64-apple-darwin.tar.xz"
+      sha256 "46bc194556b55012648a3bdee071518489c79930672522c2da95f334d5c05180"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/momiji-rs/sasso/releases/download/v0.21.0/sasso-x86_64-apple-darwin.tar.xz"
-      sha256 "483f7471ef96900123a0069348225b84c031c1c17171daa9761a8edfa892a9b6"
+      url "https://github.com/momiji-rs/sasso/releases/download/v0.22.1/sasso-x86_64-apple-darwin.tar.xz"
+      sha256 "2f4e2dc8b07255c7c3e4d0678bfaf86b6bde787e6ecec494843892ba31c6d39d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/momiji-rs/sasso/releases/download/v0.21.0/sasso-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "00938e7df374cfe39e6c0814aa76710d1e1af71c6394744ba447ea090b499bcf"
+      url "https://github.com/momiji-rs/sasso/releases/download/v0.22.1/sasso-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b7f8fb9fed06647f6cddd915cc78adc28b099538fb8b4e67c3cf81461b165cc9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/momiji-rs/sasso/releases/download/v0.21.0/sasso-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "12b38ba3f9a54cf907a5d4315a1ad55b2dffeb96d1a169dbcf9b77f3253c3da6"
+      url "https://github.com/momiji-rs/sasso/releases/download/v0.22.1/sasso-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2a9a8278ff88cc3a11d8c048c0a2686d35ea8634a44297666049853fa14fc0c8"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
